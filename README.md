@@ -1,0 +1,70 @@
+# Python Fundamentals
+
+## Overview
+
+This repository documents my Python learning journey and demonstrates a strong foundation in Python programming. It contains Jupyter Notebook exercises covering core programming concepts, built-in data structures, functions, and widely used data analysis and visualization libraries.
+
+The purpose of this repository is to strengthen problem-solving skills, understand Python programming fundamentals, and build the knowledge required for Data Analytics, Business Analytics, and Machine Learning.
+
+## Objectives
+
+* Learn Python programming from the fundamentals.
+* Understand Python syntax and programming logic.
+* Practice built-in data structures and functions.
+* Perform data manipulation using industry-standard libraries.
+* Create basic data visualizations.
+* Develop analytical and problem-solving skills for real-world applications.
+
+## Repository Contents
+
+The repository includes the following notebooks:
+
+* **Basic Code** – Introduction to Python syntax, variables, operators, and basic programming concepts.
+* **Functions** – User-defined functions, function parameters, return values, and reusable code.
+* **Strings** – String operations, indexing, slicing, formatting, and built-in string methods.
+* **Lists** – List creation, indexing, slicing, iteration, and common list operations.
+* **Tuples** – Tuple creation, unpacking, and immutable data structures.
+* **NumPy** – Array creation, mathematical operations, indexing, and numerical computing.
+* **Pandas** – DataFrames, Series, data cleaning, filtering, grouping, and data analysis.
+* **Matplotlib** – Creating basic charts and visualizing data using Python.
+* **Seaborn** – Statistical data visualization with attractive and informative plots.
+
+## Tools & Technologies
+
+* Python
+* Jupyter Notebook
+* NumPy
+* Pandas
+* Matplotlib
+* Seaborn
+
+## Skills Demonstrated
+
+* Python Programming
+* Variables and Data Types
+* Control Flow
+* Functions
+* Data Structures
+* Data Manipulation
+* Data Analysis
+* Data Visualization
+* Problem Solving
+* Exploratory Data Analysis (EDA)
+
+## Learning Outcome
+
+Through these notebooks, I developed a solid understanding of Python programming concepts and gained practical experience using essential libraries for data analysis and visualization. This repository serves as the foundation for my Machine Learning and Data Analytics projects.
+
+## Future Improvements
+
+* Add more real-world Python projects.
+* Implement file handling and exception handling examples.
+* Practice Object-Oriented Programming (OOP).
+* Develop automation scripts.
+* Build mini Python applications.
+
+## Author
+
+**Harishma Parveen**
+
+Aspiring Data Analyst | Data Science Enthusiast
