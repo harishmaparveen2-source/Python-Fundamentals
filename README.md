@@ -1,4 +1,12 @@
 # Python Fundamentals
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![File Handling](https://img.shields.io/badge/File%20Handling-43A047?style=flat-square)
+![Functions](https://img.shields.io/badge/Functions-8E24AA?style=flat-square)
+![Loops](https://img.shields.io/badge/Loops-E53935?style=flat-square)
+![OOP](https://img.shields.io/badge/Object%20Oriented%20Programming-3949AB?style=flat-square)
+![Data Structures](https://img.shields.io/badge/Data%20Structures-F57C00?style=flat-square)
+![Problem Solving](https://img.shields.io/badge/Problem%20Solving-00897B?style=flat-square)
 
 ## Overview
 
