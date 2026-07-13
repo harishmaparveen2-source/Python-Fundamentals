@@ -1,12 +1,16 @@
 # Python Fundamentals
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
 ![File Handling](https://img.shields.io/badge/File%20Handling-43A047?style=flat-square)
 ![Functions](https://img.shields.io/badge/Functions-8E24AA?style=flat-square)
-![Loops](https://img.shields.io/badge/Loops-E53935?style=flat-square)
-![OOP](https://img.shields.io/badge/Object%20Oriented%20Programming-3949AB?style=flat-square)
+![Object Oriented Programming](https://img.shields.io/badge/Object%20Oriented%20Programming-3949AB?style=flat-square)
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-F57C00?style=flat-square)
-![Problem Solving](https://img.shields.io/badge/Problem%20Solving-00897B?style=flat-square)
+![Exception Handling](https://img.shields.io/badge/Exception%20Handling-E53935?style=flat-square)
+![Modules](https://img.shields.io/badge/Modules-00897B?style=flat-square)
+![Problem Solving](https://img.shields.io/badge/Problem%20Solving-6A1B9A?style=flat-square)
+![Algorithms](https://img.shields.io/badge/Algorithms-5E35B1?style=flat-square)
+![CLI Applications](https://img.shields.io/badge/CLI%20Applications-795548?style=flat-square)
 
 ## Overview
 
